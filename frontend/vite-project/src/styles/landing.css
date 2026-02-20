@@ -1,0 +1,59 @@
+/* Full page */
+.landing-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to bottom right, #dbeafe, #ede9fe);
+}
+
+/* Card */
+.landing-card {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(14px);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  max-width: 420px;
+  width: 90%;
+}
+
+/* Robot */
+.landing-robot {
+  width: 180px;
+  margin: 0 auto 20px;
+  display: block;
+}
+
+/* Title */
+.landing-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #4f46e5;
+}
+
+/* Subtitle */
+.landing-sub {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  color: #4b5563;
+}
+
+/* Button */
+.landing-btn {
+  margin-top: 25px;
+  padding: 12px 28px;
+  background: #4f46e5;
+  color: white;
+  border-radius: 12px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.landing-btn:hover {
+  background: #4338ca;
+  transform: translateY(-2px);
+}

@@ -1,0 +1,11 @@
+/* DARK THEME */
+body[data-theme="dark"] {
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: #e5e7eb;
+}
+
+/* LIGHT THEME */
+body[data-theme="light"] {
+  background: #f9fafb;
+  color: #111827;
+}
